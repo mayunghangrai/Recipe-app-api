@@ -91,7 +91,7 @@ class RecipeDetailSerializer(RecipeSerializer):
         fields = RecipeSerializer.Meta.fields + ['description']
 
 
-class RecipeImageSerialzier(serializers.Serializer):
+class RecipeImageSerialzier(serializers.ModelSerializer):
     """Serialzier for uploading images to recipes."""
 
     class Meta:

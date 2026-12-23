@@ -7,6 +7,7 @@ A REST API for managing recipes, built with Django REST Framework and PostgreSQL
 - Email-based user accounts with token authentication
 - Create, read, update and delete recipes
 - Tags and ingredients that can be added while creating or updating a recipe
+- Image upload for recipes
 - Users can only see and change their own data
 - Interactive API documentation with Swagger UI
 - Django admin for managing data
@@ -38,6 +39,7 @@ The settings and passwords in `docker-compose.yml` are for local development onl
 | `/api/user/me/` | GET, PUT, PATCH | View or update your account |
 | `/api/recipe/recipes/` | GET, POST | List or create recipes |
 | `/api/recipe/recipes/{id}/` | GET, PUT, PATCH, DELETE | View, update or delete a recipe |
+| `/api/recipe/recipes/{id}/upload-image/` | POST | Upload an image for a recipe |
 | `/api/recipe/tags/` | GET | List your tags |
 | `/api/recipe/tags/{id}/` | PUT, PATCH, DELETE | Update or delete a tag |
 | `/api/recipe/ingredients/` | GET | List your ingredients |
